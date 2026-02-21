@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="152" viewBox="0 0 152 152">
+  <defs>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="152" height="152" rx="21" ry="21"/>
+    </clipPath>
+  </defs>
+  <!-- Background -->
+  <rect x="0" y="0" width="152" height="152" rx="21" ry="21" fill="#008f39"/>
+
+  <!-- Hanger group clipped to square -->
+  <g clip-path="url(#clip)" fill="none" stroke="white" stroke-width="9.88" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Shoulder arc -->
+    <path d="M -12.159999999999997 88.16 Q 76 59.9488 164.16 88.16"/>
+    <!-- Vertical stem to hook -->
+    <line x1="76" y1="59.9488" x2="76" y2="54.720000000000006"/>
+    <!-- Bottom bar -->
+    <line x1="-2.279999999999996" y1="88.16" x2="154.28" y2="88.16"/>
+  </g>
+
+  <!-- Eco leaf ring on hook -->
+  <circle cx="76" cy="39.52" r="15.200000000000001" fill="none" stroke="white" stroke-width="8.398"/>
+  <!-- Leaf dot -->
+  <circle cx="79.8" cy="35.720000000000006" r="4.864000000000001" fill="white"/>
+</svg>
